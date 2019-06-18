@@ -14,7 +14,7 @@ the reference section is at the end of the book; it contains name of theorem, de
 
 there are three types of exercises, computational (c), conceptual (m), and theoretical (t); they are numbered consecutively
 
-The textbook contains proof techniques in the end of the textbook [Proof Techniques](https://books.aimath.org/fcla/appendix-PT.html). Students find them useful. Instructors can remind the students that the techniques are there and available. The list supports users in deciding what technique can be used. Instructors can constantly remind students that they can find those in the textbook.
+The textbook contains [Proof Techniques](https://books.aimath.org/fcla/appendix-PT.html) in the end of the textbook . Students find them useful. Instructors can remind the students that the techniques are there and available. The list supports users in deciding what technique can be used. Instructors can constantly remind students that they can find those in the textbook.
 
 Archetypes were designed as examples or non-examples for several properties included in the textbook. When students formulate a conjecture they can check them in the list of archetypes. The students are encouraged to check them whenever they are learning new material. The archetypes include the relevant theorems. 
 
