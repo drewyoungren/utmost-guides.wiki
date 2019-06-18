@@ -25,6 +25,7 @@ Because this is a hosted version for the UTMOST project, it is important for you
 
 9. When students are logged in to the HTML version of the text and respond to either Preview Activity questions or Reading Questions, once the students hit "submit answers", the instructor can immediately see the responses when logged in to their instructor account. 
 
+10. There is an instructor's solution manual with answers and solutions to each Activity and non-WeBWorK exercise in the text.  The answers are available in the publicly posted electronic versions (both HTML and PDF).  The solutions manual is only available to instructors by direct request by email to the author (boelkinm at gvsu dot edu).
 
 
  
