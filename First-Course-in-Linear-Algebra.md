@@ -10,12 +10,12 @@ This page provides complementary information to the section "How to Use this Boo
 
 4. Each section of the HTML format of the textbook include Reading Questions (just before the Exercises). These questions are included to encourage reading the textbook before class, as part of the preparation work. The UTMOST version allows students to submit* answers to these questions directly in the HTML version and have these responses saved and recorded. The instructor version of the textbook provides all the responses from the students might need to incentivize the completion of the reading lists by giving credit to students to complete them prior to certain time, so that the instructor can read the responses. 
 
-    When students are logged in to the HTML version of the text and respond to the Reading Questions, once the students hit "submit answers", the instructor can immediately see the responses when logged in to their instructor account.
-
-     
+    When students are logged in to the HTML version of the text and respond to the Reading Questions, once the students hit "submit answers", the instructor can immediately see the responses when logged in to their instructor account. <CHECK AATA BOOK FOR THE TEXT TO USE HERE>
 
 the reference section is at the end of the book; it contains name of theorem, definitions, etc., and then find them by using control F, xxx it is not an index but it fits the needs. When it is found, there is a knowl, and the in context link.
 
 there are three types of exercises, computational (c), conceptual (m), and theoretical (t); they are numbered consecutively
 
-The textbook contains proof techniques in the end of the textbook. Students find them useful. Instructors can remind the students that the techniques are there and available. The list supports users in deciding what technique can be used. Instructors can constantly remind students that they can find those in the textbook.
+The textbook contains proof techniques in the end of the textbook [Proof Techniques](https://books.aimath.org/fcla/appendix-PT.html). Students find them useful. Instructors can remind the students that the techniques are there and available. The list supports users in deciding what technique can be used. Instructors can constantly remind students that they can find those in the textbook.
+
+Archetypes were designed as examples or non-examples for several properties included in the textbook. When students formulate a conjecture they can check them in the list of archetypes. The students are encouraged to check them whenever they are learning new material. The archetypes include the relevant theorems. 
