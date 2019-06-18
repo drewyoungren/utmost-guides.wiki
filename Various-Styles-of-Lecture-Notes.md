@@ -1,0 +1,1 @@
+The participating faculty has shared with us various strategies that they use to create their lecture notes. These vary in terms of how much they incorporate features of the textbooks, the medium that they instructor use, and the way in which they use them in the classroom. These are provided as illustrations for our participants.  
