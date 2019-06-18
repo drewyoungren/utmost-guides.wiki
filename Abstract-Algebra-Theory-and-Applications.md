@@ -16,4 +16,4 @@ The HTML format of the textbook takes advantage of the Sage programming language
 
 Each section of the HTML format of textbook contains Sage Exercises; they vary in complexity. The goal of these exercises is to get users to use technology to explore structures and make conjectures that would be very difficult to do by hand computation. For example, the Sage Exercises in Cyclic Groups ([4.9 Sage Exercises](https://books.aimath.org/aata/cyclic-sage-exercises.html)), were written to help readers explore the cyclic patterns of the group of units mod n, U(n), which is sometimes cyclic, sometimes not. By using Sage, users can easily test whether or not the U(n) is cyclic for large values of n and then make a conjecture about what the general case should be.
 
-Sage can be used in the command line of the textbook itself; Jupyter notebooks
+Sage can be used by typing a command line in a terminal window, in a Sage worksheet, and in the Jupyter notebook; but the most friendly way to learn Sage is to use the Sage cell server.  The Sage cell server is
