@@ -19,7 +19,7 @@ Because this is a hosted version for the UTMOST project, it is important for you
 
 (* see more below in #7 on completing questions and submitting answers in the HTML)
 
-7. * When students are logged in to the HTML version of the text and respond to either Preview Activity questions or Reading Questions, once the students hit "submit answers", the instructor can immediately see the responses when logged in to their instructor account. 
+7. When students are logged in to the HTML version of the text and respond to either Preview Activity questions or Reading Questions, once the students hit "submit answers", the instructor can immediately see the responses when logged in to their instructor account. 
 . WeBWorK: The anonymous WeBWorK exercises at the end of the section provide more routine problems.  When completed in the HTML version of the text, users get immediate feedback without penalty and with unlimited attempts.  
 
  
