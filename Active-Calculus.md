@@ -9,17 +9,22 @@ Because this is a hosted version for the UTMOST project, it is important for you
 
 3. Each section begins with a Preview Activity that is intended for students to complete prior to class.  Each is meant to be an accessible introduction to new ideas that rely largely on knowledge that students already have. Most Preview Activities can be completed in 15-20 minutes.  If students are logged in to the HTML version of the text, the Preview Activities can be completed* in the HTML version and the responses reviewed by the instructor.  The instructor can also incentivize the completion of the Preview Activities by asking the students to put their work on their desks for review in class.
 
-(* see more below in #7 on completing questions and submitting answers in the HTML)
+(* see more below in #9 on completing questions and submitting answers in the HTML)
 
 4. Each section has three Activities (e.g.,  Activity 1.3.2) that are designed for students to work in class. There is a PDF Activities Workbook that can be printed for use by students in class. 
 
 5.  An average section of the text is designed to be completed in about 2 hours of class meeting time.
 
-6.  Each section of the electronic versions of the text conclude with Reading Questions (just prior to the Summary).  These questions are included to encourage reading the textbook either ahead of or after class. The UTMOST version allows students to submit* answers to these questions directly in the HTML version and have these responses saved and recorded.  The instructor might need to incentivize the completion of the reading lists by giving credit to students to complete them prior to certain time, so that the instructor can read the responses.
+6.  Each section of the electronic versions of the text include Reading Questions (just prior to the Summary).  These questions are included to encourage reading the textbook either ahead of or after class. The UTMOST version allows students to submit* answers to these questions directly in the HTML version and have these responses saved and recorded.  The instructor might need to incentivize the completion of the reading lists by giving credit to students to complete them prior to certain time, so that the instructor can read the responses.
 
-(* see more below in #7 on completing questions and submitting answers in the HTML)
+(* see more below in #9 on completing questions and submitting answers in the HTML)
 
-7. When students are logged in to the HTML version of the text and respond to either Preview Activity questions or Reading Questions, once the students hit "submit answers", the instructor can immediately see the responses when logged in to their instructor account. 
-. WeBWorK: The anonymous WeBWorK exercises at the end of the section provide more routine problems.  When completed in the HTML version of the text, users get immediate feedback without penalty and with unlimited attempts.  
+7. Almost every section's Exercises include anonymous WeBWorK exercises that students can complete in the HTML version and receive immediate feedback with unlimited attempts without penalty.  The WeBWorK exercises are intended to be more routine than the following non-WeBWorK exercises. 
+
+8. Every section's Exercises include non-WeBWorK exercises that are intended to be more involved, to connect multiple ideas, to challenge students, and to encourage them to write.
+
+9. When students are logged in to the HTML version of the text and respond to either Preview Activity questions or Reading Questions, once the students hit "submit answers", the instructor can immediately see the responses when logged in to their instructor account. 
+
+
 
  
