@@ -1,9 +1,9 @@
 This page provides complementary information to the section [Features of the text](https://books.aimath.org/ac/preface-3.html).
 Because this is a hosted version for the UTMOST project, it is important for you to be aware of a few additional features of the textbook.
 
-0. Reading this guide in its entirety, will be useful for you to take advantage of the various features of the textbook, and will make your participation smoother. In other words: You need to read this guide.  Seriously.  All of it.
+0. Reading this guide in its entirety, will be useful for you to take advantage of the various features of the textbook, and will make your participation in this project smoother. In other words: You need to read this guide.  Seriously.  All of it.
 
-1. This textbook was written using PreTeXt, which allows us to keep track of what features are being used. You need a login to use the UTMOST hosted version.  Please make sure that you have your login credentials and that you and your students do all of your work logged in to the text. If you or your students open the textbook in another device, you will need to enter your credentials. You will see a small key on the right upper corner that indicates you have logged in.
+1. This textbook was written using PreTeXt, which allows us to keep track of what features are being used. You need a login to use the UTMOST hosted version. Please make sure that you have your login credentials and that you and your students do all of your work logged in to the text. If you or your students open the textbook in another device, you will need to enter your credentials. You will see a small key on the right upper corner that indicates you have logged in.
 
 2. As an UTMOST user you can highlight and annotate text. When instructors highlight, they can copy the highlighted text for another purpose (e.g., send an e-mail to students). When students highlight and annotate, the system collects meta-data (the section that is annotated and the number of annotations). The text of the annotations is private to the students. Any highlighting that is done will be visible any time that the textbook is opened.
 
