@@ -2,11 +2,24 @@ This page provides complementary information to the section [Features of the tex
 Because this is a hosted version for the UTMOST project, it is important for you to be aware of a few additional features of the textbook.
 
 0. You need to read this guide.  Seriously.  All of it.
-1. You need a login to use the UTMOST hosted version. Please make sure that you have your login credentials.
+
+1. This textbook was written using PreTeXt, which allows us to keep track of what features are being used. You need a login to use the UTMOST hosted version.  Please make sure that you have your login credentials and that you and your students do all of your work logged in to the text.
+
 2. As an UTMOST user you can highlight and annotate text. When instructors highlight, they can copy the highlighted text for another purpose (e.g., send an e-mail to students). When students highlight and annotate, the system collects meta-data (the section that is annotated and the number of annotations). The text of the annotations is private to the students. 
-3. WeBWorK: It provides routine problems, immediate feedback, not penalty, with unlimited attempt for students.  When the students e-mail the instructor, the instructor can see what problem the student is working on.
-3. Reading questions: these questions are included to incentivize reading the textbook ahead of class. The UTMOST textbooks allow students to give answers to these questions directly in the HTML version. When students do so, the instructor immediately see the responses. The instructor might need to incentivize the completion of the reading lists by giving credit to students to complete them prior to certain time, so that the instructor can read the responses.
-4. The Preview Activities are meant to be an straightforward use of knowledge that students already have. The activities require about a 10-15 minutes work. The instructor can incentivize the completion of the activities by asking the students to put their work on their desks or by completing them on the HTML textbook.
-5. This textbook has regular in-class activities (e.g.,  Activity 1.3.2) for students to work in class; (there is a PDF version of the activity book that can be used in class). 
-6. These textbooks are written using PreTeXt, which allows us to keep track of what features are being used. 
+
+3. Each section begins with a Preview Activity that is intended for students to complete prior to class.  Each is meant to be an accessible introduction to new ideas that rely largely on knowledge that students already have. Most Preview Activities can be completed in 15-20 minutes.  If students are logged in to the HTML version of the text, the Preview Activities can be completed* in the HTML version and the responses reviewed by the instructor.  The instructor can also incentivize the completion of the Preview Activities by asking the students to put their work on their desks for review in class.
+
+(* see more below in #7 on completing questions and submitting answers in the HTML)
+
+4. Each section has three Activities (e.g.,  Activity 1.3.2) that are designed for students to work in class. There is a PDF Activities Workbook that can be printed for use by students in class. 
+
+5.  An average section of the text is designed to be completed in about 2 hours of class meeting time.
+
+6.  Each section of the electronic versions of the text conclude with Reading Questions (just prior to the Summary).  These questions are included to encourage reading the textbook either ahead of or after class. The UTMOST version allows students to submit* answers to these questions directly in the HTML version and have these responses saved and recorded.  The instructor might need to incentivize the completion of the reading lists by giving credit to students to complete them prior to certain time, so that the instructor can read the responses.
+
+(* see more below in #7 on completing questions and submitting answers in the HTML)
+
+7. * When students are logged in to the HTML version of the text and respond to either Preview Activity questions or Reading Questions, once the students hit "submit answers", the instructor can immediately see the responses when logged in to their instructor account. 
+. WeBWorK: The anonymous WeBWorK exercises at the end of the section provide more routine problems.  When completed in the HTML version of the text, users get immediate feedback without penalty and with unlimited attempts.  
+
  
