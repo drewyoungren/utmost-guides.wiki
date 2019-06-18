@@ -1,4 +1,4 @@
-This page provides complementary information to the section "How to Use this Book" in the Preface of the textbook. Because this is a hosted version for the UTMOST project, it is important for you to be aware of a few additional features of the textbook.
+This page provides complementary information for participants of the UTMOST project. Because this is a hosted version for the UTMOST project, it is important for you to be aware of a few additional features of the textbook.
 
     Reading this guide in its entirety, will be useful for you to take advantage of the various features of the textbook, and will make your participation in this project smoother. In other words: You need to read this guide. Seriously. All of it.
 
@@ -6,6 +6,8 @@ This page provides complementary information to the section "How to Use this Boo
 
     As an UTMOST user you can highlight and annotate text. When instructors highlight, they can copy the highlighted text for another purpose (e.g., send an e-mail to students). When students highlight and annotate, the system collects meta-data (the section that is annotated and the number of annotations). The text of the annotations is private to the students. Any highlighting that is done will be visible any time that the textbook is opened.
 
-    Each section of the HTML format of the textbook include Reading Questions (just before the Exercises). These questions are included to encourage reading the textbook before class, as part of the preparation work. The UTMOST version allows students to submit* answers to these questions directly in the HTML version and have these responses saved and recorded. The instructor version of the textbook provides all the responses from the students might need to incentivize the completion of the reading lists by giving credit to students to complete them prior to certain time, so that the instructor can read the responses.
+    Each chapter of the HTML format of the textbook include Reading Questions (just before the Exercises). These questions are included to encourage reading the textbook before class, as part of the preparation work. The UTMOST version allows students to submit* answers to these questions directly in the HTML version and have these responses saved and recorded. The instructor version of the textbook provides all the responses from the students might need to incentivize the completion of the reading lists by giving credit to students to complete them prior to certain time, so that the instructor can read the responses.
 
 (* see more below in #9 on completing questions and submitting answers in the HTML)
+
+Be selective in what you cover in any given semester. This includes the sections of the textbook as well as the Sage exercises. You can use the chapter diagram that is presented in the [Preface](https://books.aimath.org/aata/preface-1.html). 
