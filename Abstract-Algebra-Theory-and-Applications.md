@@ -13,3 +13,5 @@ This page provides complementary information for participants of the UTMOST proj
 5. Be selective in what you cover in any given semester. This includes the sections of the textbook as well as the Sage exercises. You can use the chapter diagram that is presented in the [Preface](https://books.aimath.org/aata/preface-1.html) to make decisions about what to include or exclude.
 ## Using Sage
 The textbook takes advantage of the Sage programming language. Get acquainted with  [how this textbook uses Sage](https://books.aimath.org/aata/sets-sage.html) to learn more about it. Instructors can either assign this section to the students, or spend some time in class to illustrate who Sage works. The cells will take Python commands.  
+
+Each section of the textbook contains Sage Exercises; they vary in complexity. The goal of these exercises is to get users to use technology to explore structures and make conjectures that would be very difficult to do by hand computation. For example, the Sage Exercises in cyclic groups, were written to help readers explore the cyclic patterns of the group of units mod n, U(n), which is sometimes cyclic, sometimes not. 
