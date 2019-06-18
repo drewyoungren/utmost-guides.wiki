@@ -6,14 +6,10 @@ This page provides complementary information to the section "How to Use this Boo
 
 3. As an UTMOST user you can highlight and annotate text. When instructors highlight, they can copy the highlighted text for another purpose (e.g., send an e-mail to students). When students highlight and annotate, the system collects meta-data (the section that is annotated and the number of annotations). The text of the annotations is private to the students. Any highlighting that is done will be visible any time that the textbook is opened.
 
-4. Each section of the HTML format of the textbook include Reading Questions (just before the Exercises). These questions are included to encourage reading the textbook before class, as part of the preparation work. The UTMOST version allows students to submit* answers to these questions directly in the HTML version and have these responses saved and recorded. The instructor version of the textbook provides all the responses from the students might need to incentivize the completion of the reading lists by giving credit to students to complete them prior to certain time, so that the instructor can read the responses.
+4. Each section of the HTML format of the textbook include Reading Questions (just before the Exercises). These questions are included to encourage reading the textbook before class, as part of the preparation work. The UTMOST version allows students to submit* answers to these questions directly in the HTML version and have these responses saved and recorded. The instructor version of the textbook provides all the responses from the students might need to incentivize the completion of the reading lists by giving credit to students to complete them prior to certain time, so that the instructor can read the responses. 
 
-(* see more below in #9 on completing questions and submitting answers in the HTML)
+    When students are logged in to the HTML version of the text and respond to the Reading Questions, once the students hit "submit answers", the instructor can immediately see the responses when logged in to their instructor account.
 
-    Almost every section's Exercises include anonymous WeBWorK exercises that students can complete in the HTML version and receive immediate feedback with unlimited attempts without penalty. The WeBWorK exercises are intended to be more routine than the following non-WeBWorK exercises.
+     
 
-    Every section's Exercises include non-WeBWorK exercises that are intended to be more involved, to connect multiple ideas, to challenge students, and to encourage them to write.
-
-    When students are logged in to the HTML version of the text and respond to either Preview Activity questions or Reading Questions, once the students hit "submit answers", the instructor can immediately see the responses when logged in to their instructor account.
-
-    There is an instructor's solution manual with answers and solutions to each Activity and non-WeBWorK exercise in the text. The answers are available in the publicly posted electronic versions (both HTML and PDF). The solutions manual is only available to instructors by direct request by email to the author (boelkinm at gvsu dot edu).
+the reference section is at the end of the book; it contains name of theorem, definitions, etc., and then find them by using control F, xxx it is not an index but it fits the needs. When it is found, there is a knowl, and the in context link.
