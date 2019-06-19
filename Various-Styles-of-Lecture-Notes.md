@@ -7,6 +7,6 @@ Over the various semesters of data collection, the UTMOST participating faculty 
 These are lecture notes that the instructors write down on paper; some instructors include full text they want to write on the board as they present or that they want to make sure to say. Some instructors only write a bulleted outline to make sure that they state what they need in each lesson. These notes may include fully solved examples from the textbook or from other source. In all cases the authors keep the same nomenclature and notation as the one used in the textbook. These notes are not usually shared with the students.
 ## Online videos
 These are screen cast videos that instructors prepare with the intention to highlight points from the textbook. The video may have the instructor reading the textbook, highlighting words that need to be clarified, and explaining specific aspects of the textbook. The instructor may use an alternative example or include a different explanation or demonstration of a technique. These videos are given to the students on a specific schedule with the explicit expectation that they view and study them prior to attending class. Class time is spent on clarifying information on the video or the textbook and solving problems related to the content of the section. 
-## * Beamer/Power Point lecture notes
-## * Sage worksheets
+## Beamer/Power Point lecture notes
+## Sage worksheets
 
