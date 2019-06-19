@@ -8,5 +8,6 @@ These are lecture notes that the instructors write down on paper; some instructo
 ## Online videos
 These are screen cast videos that instructors prepare with the intention to highlight points from the textbook. The video may have the instructor reading the textbook, highlighting words that need to be clarified, and explaining specific aspects of the textbook. The instructor may use an alternative example or include a different explanation or demonstration of a technique. These videos are given to the students on a specific schedule with the explicit expectation that they view and study them prior to attending class. Class time is spent on clarifying information on the video or the textbook and solving problems related to the content of the section. 
 ## Beamer/Power Point lecture notes
+These are slide presentations that instructors create ahead of time with the intention of projecting them on a screen and avoiding writing text that may be time consuming or prone to errors. The instructor may distribute these ahead of time to the students in electronic form via their Learning Management System or bring printed copies to class. Some of these lecture notes have blank space that can be filled in during the lecture with students' work or with instructor's commentary.
 ## Sage worksheets
 
